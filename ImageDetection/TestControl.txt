@@ -1,0 +1,24 @@
+numActivationLayers: 5
+numNodes: 16440 45 30 10 5
+
+learningFactor: 0.3
+
+weightPopulationMode: 2
+minRand: -2.5
+maxRand: 2.5
+
+minErrorThreshold: 3E-4
+maxCycles: 100000
+keepAlive: 200
+
+activationFunction: Sigmoid
+
+inputSize: 5
+isTraining: false
+printWeights: false
+saveWeights: false
+
+weightsFileName: NetworkWeights.bin
+inputFolderName: activations
+truthFileName: NetworkTruth.txt
+letterOverride: f
